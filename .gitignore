@@ -1,2 +1,6 @@
 ﻿venv/
-data/
+data/*
+!data/raw/
+data/raw/*
+!data/raw/HomeCredit_columns_description.csv
+!data/raw/sample_submission.csv
